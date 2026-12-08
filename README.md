@@ -7,6 +7,8 @@
 
 #### ⭐⭐ Like this project? Support my work by giving it a star on [GitHub](https://github.com/zappee/web-scraper/) ⭐⭐
 
+**👉 Check out the [Web-Scraper for AI](https://zappee.github.io/opensource/automation/web-scraper) project website 👈**
+
 <a href="https://www.buymeacoffee.com/zappee" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
 ### 1) Overview
