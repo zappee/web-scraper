@@ -28,19 +28,19 @@ DEFAULT_TEXT_COLOR="\033[0m"
 # Show the manual.
 # ------------------------------------------------------------------------------
 function show_manual() {
-  printf "%s\n" "Name:        sitecopy"
+  printf "%s\n" "Name:        web-scraperf"
   printf "%s\n" "             Crawls a website, follows its internal links, and converts all"
   printf "%s\n" "             discovered pages into clean, structured text for AI consumption."
   printf "\n"
-  printf "%s\n" "Usage:       sitecopy.sh <url> <output-file>"
+  printf "%s\n" "Usage:       web-scraper.sh <url> <output-file>"
   printf "%s\n" "                <url>: The base URL of the website to crawl"
   printf "%s\n" "                <output-file>: The text file destination for the extracted content"
   printf "\n"
-  printf "%s\n" "Example:     ./sitecopy.sh https://zappee.github.io zappee.github.io.txt"
+  printf "%s\n" "Example:     ./web-scraper.sh https://zappee.github.io zappee.github.io.txt"
   printf "\n"
   printf "%s\n" "Author:      Arnold Somogyi <arnold.somogyi@gmail.com>"
   printf "%s\n" "Release:     February 2024"
-  printf "%s\n" "Copyright (c) 2020-2026 Remal Software and Arnold Somogyi. All rights reserved."
+  printf "%s\n" "Copyright (c) 2020-2027 Remal Software and Arnold Somogyi. All rights reserved."
 }
 
 # ----------------------------------------------------------------------------
