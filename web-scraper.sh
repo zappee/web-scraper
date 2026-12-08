@@ -28,7 +28,7 @@ DEFAULT_TEXT_COLOR="\033[0m"
 # Show the manual.
 # ------------------------------------------------------------------------------
 function show_manual() {
-  printf "%s\n" "Name:        web-scraperf"
+  printf "%s\n" "Name:        web-scraper"
   printf "%s\n" "             Crawls a website, follows its internal links, and converts all"
   printf "%s\n" "             discovered pages into clean, structured text for AI consumption."
   printf "\n"
